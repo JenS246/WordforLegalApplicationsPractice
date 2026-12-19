@@ -1,0 +1,10 @@
+{
+  "title": "ParaPro Word Challenge",
+  "description": "Master legal document formatting with our interactive Word simulator. Train on essential paralegal skills including formatting, citations, and contract review.",
+  "tags": [
+    "paralegal"
+  ],
+  "source": "https://github.com/JenS246/WordforLegalApplicationsPractice (GitHub Pages: https://jens246.github.io/WordforLegalApplicationsPractice/)",
+  "build": "npm ci && npm run build",
+  "public": "dist"
+}
